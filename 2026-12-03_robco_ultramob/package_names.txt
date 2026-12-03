@@ -1,0 +1,3 @@
+com.smart.scan.installer
+com.smart.scan
+com.app.smart.scan
