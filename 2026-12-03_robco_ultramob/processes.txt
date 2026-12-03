@@ -1,0 +1,2 @@
+smart_support_accessibility_service
+com.mkv.MobAssistance

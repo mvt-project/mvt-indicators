@@ -1,0 +1,5 @@
+id: robco_ultramob
+name: "Ultramob"
+description: "IOCs for Ultramob"
+created: 2026-12-03
+output: ultramob.stix2
