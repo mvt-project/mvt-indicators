@@ -183,6 +183,30 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--88f0c5c1-4e91-532f-836f-10917df17288",
+            "created": "2026-12-03T00:00:00.000Z",
+            "modified": "2026-12-03T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.sha256='11dcb13f9a8a7dcc9821cf4a4bf823e23f614434fdb8ff12113b54b6111f7c39']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-03T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d1ec41f5-ff61-5d77-9879-2feef4d41dbb",
+            "created": "2026-12-03T00:00:00.000Z",
+            "modified": "2026-12-03T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--88f0c5c1-4e91-532f-836f-10917df17288",
+            "target_ref": "malware--a1eb05c0-2606-5f0f-8cd7-b988fce052f5"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--e95b826f-3416-5404-9936-f95b328f6989",
             "created": "2026-12-03T00:00:00.000Z",
             "modified": "2026-12-03T00:00:00.000Z",
@@ -202,6 +226,30 @@
             "modified": "2026-12-03T00:00:00.000Z",
             "relationship_type": "indicates",
             "source_ref": "indicator--e95b826f-3416-5404-9936-f95b328f6989",
+            "target_ref": "malware--a1eb05c0-2606-5f0f-8cd7-b988fce052f5"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--fe603bd7-cae1-5f1f-820e-85d741fe8db2",
+            "created": "2026-12-03T00:00:00.000Z",
+            "modified": "2026-12-03T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[app:id='com.mkv.MobAssistance']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-03T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--11cdcb96-9634-5182-86fa-3f681b89b6b0",
+            "created": "2026-12-03T00:00:00.000Z",
+            "modified": "2026-12-03T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--fe603bd7-cae1-5f1f-820e-85d741fe8db2",
             "target_ref": "malware--a1eb05c0-2606-5f0f-8cd7-b988fce052f5"
         },
         {
@@ -255,13 +303,13 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
-            "id": "indicator--0b81ecc7-11bc-5e9d-b48e-f21028f519c3",
+            "id": "indicator--dc69fcfe-7250-528c-93a8-871aed6258da",
             "created": "2026-12-03T00:00:00.000Z",
             "modified": "2026-12-03T00:00:00.000Z",
             "indicator_types": [
                 "malicious-activity"
             ],
-            "pattern": "[app:cert.sha256='11dcb13f9a8a7dcc9821cf4a4bf823e23f614434fdb8ff12113b54b6111f7c39']",
+            "pattern": "[app:cert.md5='469c282c8bcd6288d929eb0f053faded']",
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2026-12-03T00:00:00.000Z"
@@ -269,11 +317,11 @@
         {
             "type": "relationship",
             "spec_version": "2.1",
-            "id": "relationship--538ac5d1-7f53-52ec-86ef-6506361e1ef2",
+            "id": "relationship--6f984b92-e7d3-5e60-a307-5f2d14101ecc",
             "created": "2026-12-03T00:00:00.000Z",
             "modified": "2026-12-03T00:00:00.000Z",
             "relationship_type": "indicates",
-            "source_ref": "indicator--0b81ecc7-11bc-5e9d-b48e-f21028f519c3",
+            "source_ref": "indicator--dc69fcfe-7250-528c-93a8-871aed6258da",
             "target_ref": "malware--a1eb05c0-2606-5f0f-8cd7-b988fce052f5"
         }
     ]
