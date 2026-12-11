@@ -273,3 +273,16 @@ indicators:
       repo: mvt-indicators
       branch: main
       path: 2026-04-09_sio_spyrtacus/spyrtacus.stix2
+
+  -
+    type: github
+    name: Robco Ultramob Indicators of Compromise
+    sources:
+      - Osservatorio Nessuno
+    references:
+      - https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/
+    github:
+      owner: mvt-project
+      repo: mvt-indicators
+      branch: main
+      path: 2026-12-03_robco_ultramob/ultramob.stix2
