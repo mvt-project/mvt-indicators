@@ -286,3 +286,16 @@ indicators:
       repo: mvt-indicators
       branch: main
       path: 2026-12-03_robco_ultramob/ultramob.stix2
+
+  -
+    type: github
+    name: Coruna and DarkSword web delivery
+    sources:
+      - VirusTotal
+    references:
+      - https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html
+    github:
+      owner: mvt-project
+      repo: mvt-indicators
+      branch: main
+      path: 2026-12-21_coruna_darksword_delivery/coruna_darksword_delivery.stix2

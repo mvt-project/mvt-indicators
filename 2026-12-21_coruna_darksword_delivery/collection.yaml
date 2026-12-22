@@ -1,0 +1,5 @@
+id: coruna_darksword_delivery
+name: Coruna and DarkSword web delivery
+description: Loader, delivery and configured exfiltration hosts and URLs observed by VirusTotal
+created: 2026-12-21
+output: coruna_darksword_delivery.stix2
