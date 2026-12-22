@@ -1,0 +1,232 @@
+{
+    "type": "bundle",
+    "id": "bundle--1e7acba5-f36d-5faf-b077-26ac87e4d95b",
+    "objects": [
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "name": "Coruna and DarkSword web delivery",
+            "description": "Loader, delivery and configured exfiltration hosts and URLs observed by VirusTotal",
+            "is_family": false
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--87e221b5-42cd-566f-988e-ccc5690e5e4d",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='ai2.0neclaw.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--eacc4bce-27d3-5952-848e-63501e77c9f6",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--87e221b5-42cd-566f-988e-ccc5690e5e4d",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7a35be41-05d9-5ff9-9b91-933906109187",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='feedbuzzly.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--00c1d1c9-c393-555a-ac6c-f422e2b256a3",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--7a35be41-05d9-5ff9-9b91-933906109187",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--58728852-7318-53ff-a995-a42a47efce3b",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='hallo.jiaoyang677.sbs']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--fe1e2b8b-9a4f-5480-8ea2-3f4620ef5157",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--58728852-7318-53ff-a995-a42a47efce3b",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--29ffe168-b501-59e8-9bbf-8feee7c2fbee",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='land.k8n8.shop']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--029c4911-c2c1-567d-adef-6d33871704de",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--29ffe168-b501-59e8-9bbf-8feee7c2fbee",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--c0f62301-42ef-5b35-aec7-2e5fbc275b64",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='nfhz6f2pl1izzr6.icu']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5bc710e0-7aa5-55d4-bfa4-d15c4736bba5",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--c0f62301-42ef-5b35-aec7-2e5fbc275b64",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--77d1bf51-b85a-589e-93ed-74c2a667de45",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='solidgatedomain.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d024c649-dc57-517a-9c60-2dc3aafaa0a1",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--77d1bf51-b85a-589e-93ed-74c2a667de45",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--4edf4a1a-361c-5c0e-81b9-abf0b9cf2aa9",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value='whcltjkyl.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f89a756a-e2bf-5cf9-aac8-bfdb3fae8a40",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--4edf4a1a-361c-5c0e-81b9-abf0b9cf2aa9",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--10909c21-d6f3-5c2d-a6b5-bc4b05392277",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value='https://carrieronboardpack.com/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--6e1f278b-8df0-5a9f-a917-e37d785048ea",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--10909c21-d6f3-5c2d-a6b5-bc4b05392277",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--96fd48bb-ce10-5143-a19d-9d0993deb45f",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value='https://land.k8n8.shop/js/lp-router2.js']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c765f86f-ac67-528a-9b4e-516efa158e20",
+            "created": "2026-12-21T00:00:00.000Z",
+            "modified": "2026-12-21T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--96fd48bb-ce10-5143-a19d-9d0993deb45f",
+            "target_ref": "malware--dda3a8f1-6438-5555-8e67-6a8778fe60ad"
+        }
+    ]
+}
